@@ -1,10 +1,10 @@
-# Olá, seja bem-vindo(a) 👋
+﻿# Ola, seja bem-vindo(a)
 
-Desenvolvedor back-end com foco em performance, infraestrutura e sistemas escaláveis. Trabalho com automações, APIs REST e ambientes de produção em Linux — de containers a servidores dedicados.
+Desenvolvedor back-end com foco em performance, infraestrutura e sistemas escalaveis. Trabalho com automacoes, APIs REST e ambientes de producao em Linux - de containers a servidores dedicados.
 
 ---
 
-## 🛠 Stack
+## Stack
 
 **Linguagens**
 
@@ -37,19 +37,19 @@ Desenvolvedor back-end com foco em performance, infraestrutura e sistemas escal�
 **Infraestrutura**
 
 ```
-Clusters · VPS · Servidores Dedicados
+Clusters - VPS - Servidores Dedicados
 ```
 
 ---
 
-## ⚙️ Ambiente de trabalho
+## Ambiente de trabalho
 
-- Deploy e manutenção em ambientes Linux bare-metal e virtualizado
-- Orquestração de serviços com Docker em produção
-- Configuração de Nginx como proxy reverso e load balancer
-- Gerenciamento de bancos relacionais (MySQL) e cache em memória (Redis)
-- Automações via scripts e APIs
+- Deploy e manutencao em ambientes Linux bare-metal e virtualizado
+- Orquestracao de servicos com Docker em producao
+- Configuracao de Nginx como proxy reverso e load balancer
+- Gerenciamento de bancos relacionais (MySQL) e cache em memoria (Redis)
+- Automacoes via scripts e APIs
 
 ---
 
-> *"Código que não vai pra produção não resolve problema nenhum."*
+> *"Codigo que nao vai pra producao nao resolve problema nenhum."*
